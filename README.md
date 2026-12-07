@@ -7,18 +7,6 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 
 <br clear="both"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=7792D5&multiline=true&repeat=false&width=850&center=true&lines=Exploring+data+ranging+from%3A" alt="Exploring data ranging from" />
-
-<img hspace=45 src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=5990D5&multiline=true&repeat=false&width=300&lines=%CB%9A%E2%8B%86+%E2%8A%B9%E2%82%8A++Omics+Types+%E2%82%8A%E2%8A%B9+%E2%8B%86%CB%9A" alt="Typing SVG" />
-
-<img align="left" hspace="45" width="220" src="https://github.com/user-attachments/assets/c0b9deca-4e2b-4dcc-b0ee-f8756721006b"
-alt=" omics "/>
-
-
-
-<img hspace=400 src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=5990D5&multiline=true&repeat=false&width=500&lines=obtained+via+spectrometry%F0%9F%A7%AA%F0%9F%94%AC%C2%B0%E2%9C%A9;or+sequencing%F0%9F%A7%AC%E2%8B%86%CB%9A" alt="Typing SVG" />
-
-
 <table align="center">
 <tr>
 <td align="center" valign="top" width="420">
