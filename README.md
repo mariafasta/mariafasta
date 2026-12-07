@@ -7,6 +7,10 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 
 <br clear="both"/>
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=7792D5&multiline=true&repeat=false&width=850&center=true&lines=Exploring+data+ranging+from%3A" alt="Exploring data ranging from" />
+
+<br clear="both"/>
+
 <table align="center">
 <tr>
 <td align="center" valign="top" width="420">
