@@ -16,7 +16,7 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 <td align="center" valign="top" width="420">
 <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=80ACD2FF&multiline=true&repeat=false&width=300&center=true&lines=%CB%9A%E2%8B%86+%E2%8A%B9%E2%82%8A++Omics+Types+%E2%82%8A%E2%8A%B9+%E2%8B%86%CB%9A" alt="Omics Types" />
 <br/>
-<img width="340" src="https://github.com/user-attachments/assets/c0b9deca-4e2b-4dcc-b0ee-f8756721006b" alt="omics" />
+<img width="400" src="https://github.com/user-attachments/assets/c0b9deca-4e2b-4dcc-b0ee-f8756721006b" alt="omics" />
 </td>
 <td align="center" valign="top" width="420">
 <img width="170" src="https://i.giphy.com/9vYeKsihcd89fqVxbk.webp" alt="Spectrometry and Sequencing" />
