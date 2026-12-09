@@ -24,7 +24,6 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen+&duration=800&pause=1&color=80ACD2&multiline=true&repeat=false&width=435&center=true&lines=Sample+prep%2Fdata+obtained+via+;sequencing+or+spectrometry+%F0%9F%A7%AC%F0%9F%94%AC" alt="Sample prep and data obtained via sequencing or spectrometry" />
 <br/><br/>
 img width="170" src="https://i.giphy.com/HriUhC8E2Hqdf0gA76.webp" alt="Writing notes"/>
-
 </td>
 </tr>
 
