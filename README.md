@@ -21,10 +21,10 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 </td>
 <td align="center" valign="top" width="420">
 <img width="170" src="https://i.giphy.com/9vYeKsihcd89fqVxbk.webp" alt="Spectrometry and Sequencing" />
-<img width="170" src="https://i.giphy.com/HriUhC8E2Hqdf0gA76.webp" alt="Writing notes" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen+&duration=800&pause=1&color=80ACD2&multiline=true&repeat=false&width=435&center=true&lines=Sample+prep%2Fdata+obtained+via+;sequencing+or+spectrometry+%F0%9F%A7%AC%F0%9F%94%AC" alt="Sample prep and data obtained via sequencing or spectrometry" />
 <br/><br/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=80ACD2FF&multiline=true&repeat=false&width=435&center=true&lines=sample+prep+and+data+;obtained+via+sequencing%F0%9F%A7%AA%F0%9F%94%AC%C2%B0%E2%9C%A9;or+spectrometry%F0%9F%A7%AC%E2%8B%86%CB%9A"
-alt="Spectrometry or sequencing" />
+img width="170" src="https://i.giphy.com/HriUhC8E2Hqdf0gA76.webp" alt="Writing notes"/>
+
 </td>
 </tr>
 
