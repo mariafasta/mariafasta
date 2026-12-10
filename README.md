@@ -32,15 +32,16 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 
 <tr>  
 <td align="center" valign="top" > 
-<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=80ACD2&repeat=false&width=435&center=true&lines=to+non+omics+data++%E2%8B%86.%CB%9A+%E2%9A%9B%EF%B8%8E+%F0%9F%A7%AA%E2%98%A3%EF%B8%8E+%3A%E2%80%A2." alt="To non omics types" /> 
-<br/>
 <img width="140" src="https://i.giphy.com/6MR6oype97pPJyqeru.webp" alt="girl with equipment" />
+<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=80ACD2&repeat=false&width=435&center=true&lines=to+non+omics+data++%E2%8B%86.%CB%9A+%E2%9A%9B%EF%B8%8E+%F0%9F%A7%AA%E2%98%A3%EF%B8%8E+%3A%E2%80%A2." alt="To non omics types" /> 
 <img width="140" src="https://i.giphy.com/w0b9JUxuI6DvBasetY.webp" alt="girl with equipement 2" /> 
 </td>
 <td align="center" valign="top" >
 <img width="140" src="https://i.giphy.com/InLeBtXAldAZ2.webp" alt="A drawing of a waterfall with green grass, set against a starry night sky with a full moon and stars"/>
-<br/><br/>
 <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=800&pause=1&color=80ACD2&multiline=true&repeat=false&width=435&center=true&lines=and+environmental+datasets+%E2%8B%86%E2%AD%92%F0%9F%94%AD" alt="and environmental datasets" />
+<br/><br/>
+<img width="140" src="https://i.giphy.com/ZxqYlvNlNjg4M.webp" alt="animation of a spinning planet with sparkles around it"/>
 </td> 
 </tr>
 </table>
