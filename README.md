@@ -76,7 +76,7 @@
  <!-- Markup & Data Serialization -->
  <kbd><img src="https://shields.io" alt="JSON-LD" /></kbd>
  <kbd><img src="https://shields.io" alt="YAML" /></kbd>
- <kbd><img src="https://shields.io" alt="XML" /></kbd>
+ <kbd><img src="https://shields.io" alt="XML"/> </kbd>
  <kbd><img src="https://shields.io" alt="Markdown" /></kbd>
  </p>
 
