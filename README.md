@@ -45,3 +45,35 @@ alt="a moving image showing programming text on a mini notebook, with a pixelate
 </td> 
 </tr>
 </table>
+
+<br clear="both"/>
+
+<div align="center">
+
+<img width="320" src="https://i.giphy.com/A1kfWSbt6HeEiPRkH1.webp" alt="image type for a blockquote, featuring a small animation of two computers establishing a connection" />
+
+<table aria-label="a single-cell, centered table to highlight the mission statement regarding reproducible metadata and FAIR data">
+<tr>
+<td align="center" width="750">
+<br/>
+<em>
+"Focusing on providing a real base to make reproducible metadata and keep it safe. Creating a <strong>FAIR</strong> space for all subjectivities surviving as humans, with histories, needs, and feelings. To provide holding, recognition, and testimony to them, and to their data. 
+</em> 
+<br/><br/>
+</td>
+</tr>
+</table>
+</div>
+
+<br clear="both"/>
+
+<div align="center" width="750" >
+ 
+<blockquote>
+<em>
+:octocat:
+</em>
+</blockquote>
+</div>
+
+
