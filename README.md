@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Banner Principal (Único Typing SVG para evitar erro de carregamento) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=3900&pause=900&color=AFA3DFFF&width=850&center=true&lines=Hi%2C+I'm+Maria.+22+y%2Fo+!+%28%CB%B6%CB%83+%E1%B5%95+%CB%82%CB%B6%29+.%E1%90%9F.%E1%90%9F;Self-taught+from+Brazil-%3E%F0%9F%8C%8D+;Learning+from+scratch%28%E3%81%A4%CB%83+%E1%B5%95+%CB%82%29%E3%81%A4%F0%9F%94%A8" alt="Hi, I'm Maria, 22 years old! Self-taught from Brazil, learning from scratch." />
+  
+  <img src="https://readme-typing-svg.herokuapp.com?font=Silkscreen&duration=3900&pause=900&color=AFA3DFFF&width=850&center=true&lines=Hi%2C+I'm+Maria.+22+y%2Fo+!+%28%CB%B6%CB%83+%E1%B5%95+%CB%82%CB%B6%29+.%E1%90%9F.%E1%90%9F;Self-taught+from+Brazil-%3E%F0%9F%8C%8D+;Learning+from+scratch%28%E3%81%A4%CB%83+%E1%B5%95+%CB%82%29%E3%81%A4%F0%9F%94%A8" width="200" alt="Hi, I'm Maria, 22 years old! Self-taught from Brazil, learning from scratch." />
 
   <br/>
 
