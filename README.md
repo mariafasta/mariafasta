@@ -116,24 +116,27 @@
 
  <br/> 
 
-<img width="280" src="https://i.giphy.com/nLJwD5bPJorZykKJB4.webp" alt="See you soon!" />
-
 ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&labelColor=a8d9ff&color=a8d9ff) 
 
 <blockquote>
-  <p align="center">
+ 
   <br/>
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white"/>
+  <br/>
   <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=white"/>
+  <br/>
   <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white"/>
     </em>
   </p>
-  <p align="center">
-    <img src="https://shields.io" alt="Python" />
+  <!--img src="https://shields.io" alt="Python" -->
    <br>
     <img src="https://shields.io" alt="R" />
     <img src="https://shields.io" alt="FAIR Data" />
   </p>
 </blockquote>
 
+<img width="280" src="https://i.giphy.com/S5JSwmQYHOGMo.webp" alt="An animated banner that says under construction, as my README file and my professional journey are currently a work in progress." />
+
+
+<img width="280" src="https://i.giphy.com/nLJwD5bPJorZykKJB4.webp" alt="See you soon!" />
 
