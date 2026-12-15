@@ -59,8 +59,6 @@
 
 <br/>
 
-<h3>˚⋆ ⊹₊ Exploring & Learning (Biocuration & Data Stewardship) ₊⊹ ⋆˚</h3>
-
  <!-- Languages & Pipelines -->
 
 <h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
