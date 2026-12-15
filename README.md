@@ -115,16 +115,20 @@
  </p>
 
  <br/> 
-
+  <!-- Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata  -->
+  
 ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&labelColor=a8d9ff&color=a8d9ff) 
 
 <blockquote>
  
   <br/>
+  <!-- Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets (.csv, .tsv). -->
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white"/>
   <br/>
+  <!-- NumPy: Python library for calculations. Handling numerical arrays and missing values (NaN). -->
   <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=white"/>
   <br/>
+  <!-- SciPy: Python's scientific library. Run statistical tests and numerical analyses on data. -->
   <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white"/>
     </em>
   </p>
