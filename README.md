@@ -59,15 +59,10 @@
 
 <br/>
 
- <!-- Languages & Pipelines -->
-
 <h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
  
  
   <br/> 
-
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) 
-
 
 ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&labelColor=a8d9ff&color=a8d9ff "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
 
@@ -80,9 +75,16 @@
   <br/>
 
   <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=white" alt="NumPy: Python library for calculations. Handling numerical arrays and missing values (NaN)"/>
-  <br/>
+ 
+ <br/>
+
   <!-- SciPy: Python's scientific library. Run statistical tests and numerical analyses on data. -->
   <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=white" alt="SciPy: Python's scientific library. Run statistical tests and numerical analyses on data."/>
+ 
+ <br/>
+
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) 
+
 </blockquote>
 
 <blockquote>
