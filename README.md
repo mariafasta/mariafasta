@@ -81,15 +81,14 @@
   <!-- SciPy: Python's scientific library. Run statistical tests and numerical analyses on data. -->
   <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=white" alt="SciPy: Python's scientific library. Run statistical tests and numerical analyses on data."/>
  
- <br/>
-
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) 
-
 </blockquote>
 
 <blockquote>
  
  ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=plastic&logo=r&logoColor=white "R: language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
+
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) 
+
 
 </blockquote> 
 
