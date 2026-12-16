@@ -60,17 +60,50 @@
 <br/>
 
 <table align="left">
-  
-<h3>My learning focuses and interests:</h3>
 
 <br/>
+
+<h3>What I know</h3>
+
+<h3>Literally nothing; I’m still studying everything that’s here.</h3>
+
+<br/>
+
+<h3>My Learning focuses and interests:</h3>
+
+<h3>Topics I am really currently investing time in</h3>
+
+![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=E7B38A) 
+
+![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&logoColor=000000&color=E7B38A)
+
+![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=000000&color=E7B38A)
+
+![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=E7B38A "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
+
+![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=E7B38A "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
+
+![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
+
+![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=E7B38A "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
+
+![Galaxy training ](https://img.shields.io/badge/Galaxy_training-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
+
+![Galaxy Project](https://img.shields.io/badge/Galaxy_Project-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
+
+![Bioconductor](https://img.shields.io/badge/Bioconductor-1000?style=plastic&logo=bioconductor&logoColor=000000&color=E7B38A)
+
+![R](https://img.shields.io/badge/R-1000?style=plastic&logo=r&logoColor=000000&color=E7B38A "R:language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
+
+![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=E7B38A)
+
+![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=E7B38A "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
+
+ <h3>What I'm curious about:</h3>
 
 <h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
 
 <blockquote>
-  
- ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=E7B38A "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
-
 
 ![Pandas](https://img.shields.io/badge/pandas-1000?style=plastic&logo=pandas&logoColor=000000&color=E7B38A "Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets(.csv, .tsv)")
   
@@ -80,8 +113,6 @@
 
 ![SciPy](https://img.shields.io/badge/SciPy-1000?style=plastic&logo=scipy&logoColor=000000&color=E7B38A "SciPy: Python's scientific library. Run statistical tests and numerical analyses on data.")
 
- 
-![R](https://img.shields.io/badge/R-1000?style=plastic&logo=r&logoColor=000000&color=E7B38A "R:language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
 
 ![Bash Script](https://img.shields.io/badge/bash_script-1000?style=plastic&logo=gnu-bash&logoColor=000000&color=E7B38A) 
 
@@ -91,19 +122,8 @@
 <h3>˚⋆ ⊹₊ Text, Data, and Documentation Formats ₊⊹ ⋆˚</h3>
 
 <blockquote>
-
-![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=E7B38A "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
-
-![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=E7B38A "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
  
-
-![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
-  
-
-![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=E7B38A "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
- 
- 
-![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=E7B38A "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
+ ![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=E7B38A "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
 
    
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=E7B38A "Scientific typesetting language. Write mathematical formulas and references within your reports.")
@@ -126,13 +146,7 @@
 
 ![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=000000&color=E7B38A)
 
-![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&logoColor=000000&color=E7B38A)
-
 ![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&llogoColor=000000&color=E7B38A)
-
-![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=000000&color=E7B38A)
-
-![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=E7B38A)
 
 ![Darwin Core](https://img.shields.io/badge/Darwin_Core-1000?style=plastic&logoColor=000000&color=E7B38A)
 
@@ -165,9 +179,7 @@
 <blockquote>
 
  <!-- NASA & Space Missions -->
-
-![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=E7B38A) 
-
+ 
 ![Space and Planetary Mission Data](https://img.shields.io/badge/Space_and_Planetary_Mission_Data-1000?style=plastic&logo=rocket&logoColor=000000&color=E7B38A)
 
 <!-- Open Bio & Marine/Paleo Ecosystems -->
@@ -191,12 +203,6 @@
 <h3>˚⋆ ⊹₊ Bioinformatics & Omics Communities ₊⊹ ⋆˚</h3>
 
 <blockquote>
-
-![Galaxy training ](https://img.shields.io/badge/Galaxy_training-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
-
-![Galaxy Project](https://img.shields.io/badge/Galaxy_Project-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
-
-![Bioconductor](https://img.shields.io/badge/Bioconductor-1000?style=plastic&logo=bioconductor&logoColor=000000&color=E7B38A)
 
 ![Open Bioinformatics Foundation](https://img.shields.io/badge/Open_Bioinformatics_Foundation-1000?style=plastic&logo=opensourceinitiative&logoColor=000000&color=E7B38A)
 
