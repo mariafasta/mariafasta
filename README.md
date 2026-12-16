@@ -123,9 +123,9 @@
 
 <blockquote>
  
-![Nextflow](https://img.shields.io/badge/Nextflow-1000?style=plastic&logo=nextflow&logoColor=d3ebe4&labelColor=dbfdf7&color=d3ebe4 "A workflow manager widely used in bioinformatics (the foundation of the nf-core project). It enables the execution of computationally intensive and reproducible scientific analyses on any computer or in the cloud.")
+![Nextflow](https://img.shields.io/badge/Nextflow-1000?style=plastic&logo=nextflow&logoColor=000000&color=5B89BE "A workflow manager widely used in bioinformatics (the foundation of the nf-core project). It enables the execution of computationally intensive and reproducible scientific analyses on any computer or in the cloud.")
 
-![Snakemake](https://img.shields.io/badge/Snakemake-1000?style=plastic&logo=python&logoColor=000000&labelColor=a8d9ff&color=a8d9ff "Python-based workflow manager. Connects various analysis steps (e.g., downloading -> cleaning -> generating a plot) automatically.")
+![Snakemake](https://img.shields.io/badge/Snakemake-1000?style=plastic&logo=python&logoColor=000000&color=5B89BE "Python-based workflow manager. Connects various analysis steps (e.g., downloading -> cleaning -> generating a plot) automatically.")
 
 </blockquote>
 
