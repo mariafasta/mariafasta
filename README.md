@@ -63,21 +63,21 @@
 
 <blockquote>
   
- ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=A8B875 "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
+ ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=E7B38A "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
 
 
-![Pandas](https://img.shields.io/badge/pandas-1000?style=plastic&logo=pandas&logoColor=000000&color=A8B875 "Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets(.csv, .tsv)")
+![Pandas](https://img.shields.io/badge/pandas-1000?style=plastic&logo=pandas&logoColor=000000&color=E7B38A "Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets(.csv, .tsv)")
   
 
-![NumPy](https://img.shields.io/badge/NumPy-1000?style=plastic&logo=numpy&logoColor=000000&color=A8B875 "NumPy:Python library for calculations. Handling numerical arrays and missing values (NaN)")
+![NumPy](https://img.shields.io/badge/NumPy-1000?style=plastic&logo=numpy&logoColor=000000&color=E7B38A "NumPy:Python library for calculations. Handling numerical arrays and missing values (NaN)")
  
 
-![SciPy](https://img.shields.io/badge/SciPy-1000?style=plastic&logo=scipy&logoColor=000000&color=A8B875 "SciPy: Python's scientific library. Run statistical tests and numerical analyses on data.")
+![SciPy](https://img.shields.io/badge/SciPy-1000?style=plastic&logo=scipy&logoColor=000000&color=E7B38A "SciPy: Python's scientific library. Run statistical tests and numerical analyses on data.")
 
  
-![R](https://img.shields.io/badge/R-1000?style=plastic&logo=r&logoColor=000000&color=A8B875 "R:language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
+![R](https://img.shields.io/badge/R-1000?style=plastic&logo=r&logoColor=000000&color=E7B38A "R:language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
 
-![Bash Script](https://img.shields.io/badge/bash_script-1000?style=plastic&logo=gnu-bash&logoColor=000000&color=A8B875) 
+![Bash Script](https://img.shields.io/badge/bash_script-1000?style=plastic&logo=gnu-bash&logoColor=000000&color=E7B38A) 
 
 
 </blockquote> 
@@ -85,23 +85,22 @@
 <h3>˚⋆ ⊹₊ Text, Data, and Documentation Formats ₊⊹ ⋆˚</h3>
 
 <blockquote>
+
+![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=E7B38A "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
+
+![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=E7B38A "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
  
-![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=4D5485 "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
+
+![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
   
 
- ![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=4D5485 "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
+![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=E7B38A "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
  
-  
- ![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=4D5485 "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
-  
-   
-![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=4D5485 "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
  
-   
- ![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=4D5485 "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
+![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=E7B38A "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
 
    
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=4D5485 "Scientific typesetting language. Write mathematical formulas and references within your reports.")
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=E7B38A "Scientific typesetting language. Write mathematical formulas and references within your reports.")
 
 </blockquote>
 
@@ -109,9 +108,9 @@
 
 <blockquote>
  
-![Nextflow](https://img.shields.io/badge/Nextflow-1000?style=plastic&logo=nextflow&logoColor=000000&color=5B89BE "A workflow manager widely used in bioinformatics (the foundation of the nf-core project). It enables the execution of computationally intensive and reproducible scientific analyses on any computer or in the cloud.")
+![Nextflow](https://img.shields.io/badge/Nextflow-1000?style=plastic&logo=nextflow&logoColor=000000&color=E7B38A "A workflow manager widely used in bioinformatics (the foundation of the nf-core project). It enables the execution of computationally intensive and reproducible scientific analyses on any computer or in the cloud.")
 
-![Snakemake](https://img.shields.io/badge/Snakemake-1000?style=plastic&logo=python&logoColor=000000&color=5B89BE "Python-based workflow manager. Connects various analysis steps (e.g., downloading -> cleaning -> generating a plot) automatically.")
+![Snakemake](https://img.shields.io/badge/Snakemake-1000?style=plastic&logo=python&logoColor=000000&color=E7B38A "Python-based workflow manager. Connects various analysis steps (e.g., downloading -> cleaning -> generating a plot) automatically.")
 
 </blockquote>
 
@@ -119,21 +118,21 @@
 
 <blockquote>
 
-![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=000000&color=B1548F)
+![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=000000&color=E7B38A)
 
-![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&labelColor=B1548F&color=B1548F)
+![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&logoColor=000000&color=E7B38A)
 
-![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&labelColor=B1548F&color=B1548F)
+![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&llogoColor=000000&color=E7B38A)
 
-![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=000000&color=B1548F)
+![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=000000&color=E7B38A)
 
-![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=B1548F)
+![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=E7B38A)
 
-![Darwin Core](https://img.shields.io/badge/Darwin_Core-1000?style=plastic&labelColor=B1548F&color=B1548F)
+![Darwin Core](https://img.shields.io/badge/Darwin_Core-1000?style=plastic&logoColor=000000&color=E7B38A)
 
-![RO-Crate](https://img.shields.io/badge/RO--Crate-1000?style=plastic&logo=json&logoColor=000000&color=B1548F)
+![RO-Crate](https://img.shields.io/badge/RO--Crate-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A)
 
-![Bioschemas](https://img.shields.io/badge/Bioschemas-1000?style=plastic&logo=json&logoColor=000000&color=B1548F)
+![Bioschemas](https://img.shields.io/badge/Bioschemas-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A)
 
 </blockquote>
 
@@ -141,17 +140,17 @@
 
 <blockquote>
 
-![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-%23000000.svg?style=plastic&logo=readthedocs&logoColor=000000&color=755388)
+![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-1000?style=plastic&logo=readthedocs&logoColor=000000&color=E7B38A)
 
-![Docusaurus](https://img.shields.io/badge/docusaurus-%233ECC5F.svg?style=plastic&logo=docusaurus&logoColor=000000&color=755388)
+![Docusaurus](https://img.shields.io/badge/docusaurus-1000?style=plastic&logo=docusaurus&logoColor=000000&color=E7B38A)
 
-![Sphinx](https://img.shields.io/badge/Sphinx-1000?style=plastic&logo=sphinx&logoColor=000000&color=755388)
+![Sphinx](https://img.shields.io/badge/Sphinx-1000?style=plastic&logo=sphinx&logoColor=000000&color=E7B38A)
 
-![Docsify](https://img.shields.io/badge/docsify-%232ECE53.svg?style=plastic&logo=docsify&logoColor=000000&color=755388)
+![Docsify](https://img.shields.io/badge/docsify-1000?style=plastic&logo=docsify&logoColor=000000&color=E7B38A)
 
-![Quarto](https://img.shields.io/badge/Quarto-1000?style=plastic&logo=quarto&logoColor=000000&color=755388)
+![Quarto](https://img.shields.io/badge/Quarto-1000?style=plastic&logo=quarto&logoColor=000000&color=E7B38A)
 
-![MkDocs](https://img.shields.io/badge/MkDocs-1000?style=plastic&logo=materialformkdocs&logoColor=000000&color=755388)
+![MkDocs](https://img.shields.io/badge/MkDocs-1000?style=plastic&logo=materialformkdocs&logoColor=000000&color=E7B38A)
 
 </blockquote>
 
@@ -161,25 +160,25 @@
 
  <!-- NASA & Space Missions -->
 
-![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=B36232) 
+![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=E7B38A) 
 
-![Space and Planetary Mission Data](https://img.shields.io/badge/Space_and_Planetary_Mission_Data-1000?style=plastic&logo=rocket&logoColor=000000&color=B36232)
+![Space and Planetary Mission Data](https://img.shields.io/badge/Space_and_Planetary_Mission_Data-1000?style=plastic&logo=rocket&logoColor=000000&color=E7B38A)
 
 <!-- Open Bio & Marine/Paleo Ecosystems -->
 
-![AusMicrobiome](https://img.shields.io/badge/AusMicrobiome-1000?style=plastic&logo=openaccess&logoColor=000000&color=B36232)
+![AusMicrobiome](https://img.shields.io/badge/AusMicrobiome-1000?style=plastic&logo=openaccess&logoColor=000000&color=E7B38A)
   
-![NASA OB.DAAC](https://img.shields.io/badge/NASA_OB.DAAC-1000?style=plastic&logo=nasa&logoColor=000000&color=B36232)
+![NASA OB.DAAC](https://img.shields.io/badge/NASA_OB.DAAC-1000?style=plastic&logo=nasa&logoColor=000000&color=E7B38A)
 
-![Galaxy Ecology](https://img.shields.io/badge/Galaxy_Ecology-1000?style=plastic&logo=docker&logoColor=000000&color=B36232)
+![Galaxy Ecology](https://img.shields.io/badge/Galaxy_Ecology-1000?style=plastic&logo=docker&logoColor=000000&color=E7B38A)
 
 <!-- Paleobiology & Ancient DNA -->
 
-![Palaeoverse](https://img.shields.io/badge/Palaeoverse-%23276DC3.svg?style=plastic&logoColor=000000&color=B36232)
+![Palaeoverse](https://img.shields.io/badge/Palaeoverse-%23276DC3.svg?style=plastic&logoColor=000000&color=E7B38A)
 
-![Neotoma Paleoecology Database](https://img.shields.io/badge/Neotoma_Paleoecology_Database-1000?style=plastic&logoColor=000000&color=B36232)
+![Neotoma Paleoecology Database](https://img.shields.io/badge/Neotoma_Paleoecology_Database-1000?style=plastic&logoColor=000000&color=E7B38A)
 
-![SPAAM Ancient Metagenomics](https://img.shields.io/badge/SPAAM_Ancient_Metagenomics-1000?style=plastic&logo=openaccess&logoColor=000000&color=B36232)
+![SPAAM Ancient Metagenomics](https://img.shields.io/badge/SPAAM_Ancient_Metagenomics-1000?style=plastic&logo=openaccess&logoColor=000000&color=E7B38A)
 
 </blockquote>
 
