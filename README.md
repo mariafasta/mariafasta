@@ -70,24 +70,24 @@
 <blockquote>
   <br/>
 
- <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=000000&color=9FD4F7" alt="Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets (.csv, .tsv)"/>
+ <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=000000&color=A8B875" alt="Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets (.csv, .tsv)"/>
   
   <br/>
 
-  <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=000000&color=9FD4F7" alt="NumPy: Python library for calculations. Handling numerical arrays and missing values (NaN)"/>
+  <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=000000&color=A8B875" alt="NumPy: Python library for calculations. Handling numerical arrays and missing values (NaN)"/>
  
  <br/>
 
   <!-- SciPy: Python's scientific library. Run statistical tests and numerical analyses on data. -->
-  <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=000000&color=9FD4F7" alt="SciPy: Python's scientific library. Run statistical tests and numerical analyses on data."/>
+  <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=000000&color=A8B875" alt="SciPy: Python's scientific library. Run statistical tests and numerical analyses on data."/>
  
 </blockquote>
 
 <blockquote>
  
- ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=9FD4F7 "R: language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
+ ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=A8B875 "R: language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=000000&color=9FD4F7) 
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=000000&color=A8B875) 
 
 
 </blockquote> 
