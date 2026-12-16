@@ -64,7 +64,7 @@
  
   <br/> 
 
-![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=9FD4F7 "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
+![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=A8B875 "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
 
 
 <blockquote>
