@@ -96,26 +96,26 @@
 
 <blockquote>
  
-  ![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=white "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
+  ![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=4D5485 "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
   <br/>
 
-  ![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=ca0422&labelColor=c0c0c0&color=c0c0c0 "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
+  ![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=4D5485 "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
  
   <br/>
   
-  ![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=c0c0c0&labelColor=c0c0c0&color=c0c0c0 "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
+  ![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=4D5485 "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
   
    <br/>
 
- ![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=658fcf&labelColor=c0c0c0&color=c0c0c0 "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
+ ![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=4D5485 "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
  
    <br/>
    
-![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=ffffff&labelColor=000000&color=000000 "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
+![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=4D5485 "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
 
    <br/>
    
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white "Scientific typesetting language. Write mathematical formulas and references within your reports.")
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=4D5485 "Scientific typesetting language. Write mathematical formulas and references within your reports.")
 
 </blockquote>
 
