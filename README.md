@@ -175,25 +175,25 @@
 
  <!-- NASA & Space Missions -->
 
-![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=ffffff&labelColor=E03C31&color=000000) 
+![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=D293B7) 
 
-![Space and Planetary Mission Data](https://img.shields.io/badge/Space_and_Planetary_Mission_Data-1000?style=plastic&logo=rocket&logoColor=ffffff&labelColor=D33847&color=000000)
+![Space and Planetary Mission Data](https://img.shields.io/badge/Space_and_Planetary_Mission_Data-1000?style=plastic&logo=rocket&logoColor=000000&color=D293B7)
 
 <!-- Open Bio & Marine/Paleo Ecosystems -->
 
-![AusMicrobiome](https://img.shields.io/badge/AusMicrobiome-1000?style=plastic&logo=openaccess&logoColor=ffffff&labelColor=beeef3&color=000000)
+![AusMicrobiome](https://img.shields.io/badge/AusMicrobiome-1000?style=plastic&logo=openaccess&logoColor=000000&color=D293B7)
   
-![NASA OB.DAAC](https://img.shields.io/badge/NASA_OB.DAAC-1000?style=plastic&logo=nasa&logoColor=ffffff&labelColor=E03C31&color=000000)
+![NASA OB.DAAC](https://img.shields.io/badge/NASA_OB.DAAC-1000?style=plastic&logo=nasa&logoColor=000000&color=D293B7)
 
-![Galaxy Ecology](https://img.shields.io/badge/Galaxy_Ecology-1000?style=plastic&logo=docker&logoColor=ffffff&labelColor=6172FF&color=000000)
+![Galaxy Ecology](https://img.shields.io/badge/Galaxy_Ecology-1000?style=plastic&logo=docker&logoColor=000000&color=D293B7)
 
 <!-- Paleobiology & Ancient DNA -->
 
-![Palaeoverse](https://img.shields.io/badge/Palaeoverse-%23276DC3.svg?style=plastic&logo=r&logoColor=white)
+![Palaeoverse](https://img.shields.io/badge/Palaeoverse-%23276DC3.svg?style=plastic&logoColor=000000&color=D293B7)
 
-![Neotoma Paleoecology Database](https://img.shields.io/badge/Neotoma_Paleoecology_Database-1000?style=plastic&labelColor=3DA639&color=000000)
+![Neotoma Paleoecology Database](https://img.shields.io/badge/Neotoma_Paleoecology_Database-1000?style=plastic&logoColor=000000&color=D293B7)
 
-![SPAAM Ancient Metagenomics](https://img.shields.io/badge/SPAAM_Ancient_Metagenomics-1000?style=plastic&logo=openaccess&logoColor=ffffff&labelColor=beeef3&color=000000)
+![SPAAM Ancient Metagenomics](https://img.shields.io/badge/SPAAM_Ancient_Metagenomics-1000?style=plastic&logo=openaccess&logoColor=000000&color=D293B7)
 
 </blockquote>
 
