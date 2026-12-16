@@ -57,6 +57,8 @@
 
 </div>
 
+<h3>My learning focuses and interests:</h3>
+
 <br/>
 
 <h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
