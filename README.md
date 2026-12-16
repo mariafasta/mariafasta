@@ -60,34 +60,24 @@
 <br/>
 
 <h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
- 
- 
-  <br/> 
-
-![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=A8B875 "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
-
 
 <blockquote>
-  <br/>
-
- <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=000000&color=A8B875" alt="Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets (.csv, .tsv)"/>
   
-  <br/>
+ ![Python](https://img.shields.io/badge/Python-1000?style=plastic&logo=python&logoColor=000000&color=A8B875 "Python: one of the main programming languages. Used to automate tasks, download data from scientific APIs, and organize metadata")
 
-  <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=plastic&logo=numpy&logoColor=000000&color=A8B875" alt="NumPy: Python library for calculations. Handling numerical arrays and missing values (NaN)"/>
+
+![Pandas](https://img.shields.io/badge/pandas-1000?style=plastic&logo=pandas&logoColor=000000&color=A8B875 "Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets(.csv, .tsv)")
+  
+
+![NumPy](https://img.shields.io/badge/NumPy-1000?style=plastic&logo=numpy&logoColor=000000&color=A8B875 "NumPy:Python library for calculations. Handling numerical arrays and missing values (NaN)")
  
- <br/>
 
-  <!-- SciPy: Python's scientific library. Run statistical tests and numerical analyses on data. -->
-  <img src="https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=000000&color=A8B875" alt="SciPy: Python's scientific library. Run statistical tests and numerical analyses on data."/>
+![SciPy](https://img.shields.io/badge/SciPy-1000?style=plastic&logo=scipy&logoColor=000000&color=A8B875 "SciPy: Python's scientific library. Run statistical tests and numerical analyses on data.")
+
  
-</blockquote>
+![R](https://img.shields.io/badge/R-1000?style=plastic&logo=r&logoColor=000000&color=A8B875 "R:language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
 
-<blockquote>
- 
- ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=A8B875 "R: language focused on statistics and science. Ecological and biological analysis, data cleaning, and the generation of scientific graphs.")
-
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=000000&color=A8B875) 
+![Bash Script](https://img.shields.io/badge/bash_script-1000?style=plastic&logo=gnu-bash&logoColor=000000&color=A8B875) 
 
 
 </blockquote> 
@@ -96,24 +86,20 @@
 
 <blockquote>
  
-  ![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=4D5485 "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
-  <br/>
-
-  ![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=4D5485 "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
- 
-  <br/>
+![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=4D5485 "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
   
-  ![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=4D5485 "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
-  
-   <br/>
 
- ![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=4D5485 "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
+ ![YAML](https://img.shields.io/badge/YAML-1000?style=plastic&logo=yaml&logoColor=000000&color=4D5485 "YAML	Clean and readable configuration format (.yml).	Used for configuring pipelines (Snakemake/Nextflow), websites (MkDocs), and metadata")
  
-   <br/>
+  
+ ![JSON / JSON-LD](https://img.shields.io/badge/JSON_%2F_JSON--LD-1000?style=plastic&logo=json&logoColor=000000&color=4D5485 "JSON (JavaScript Object Notation) is simply a data structure format (like a table or a text-based list), whereas JSON-LD (JSON for Linking Data) is a specialized extension of JSON designed to add semantic meaning and connect data across the web (Data Linking). In practice, all JSON-LD is valid JSON, but not all JSON is JSON-LD.")
+  
    
-![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=4D5485 "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
+![XML](https://img.shields.io/badge/XML-1000?style=plastic&logo=xml&logoColor=000000&color=4D5485 "XML:Is a classic format structured using tags (<tag>). Read and validate legacy metadata from museums, biological collections, and scientific repositories.")
+ 
+   
+ ![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=4D5485 "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
 
-   <br/>
    
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=4D5485 "Scientific typesetting language. Write mathematical formulas and references within your reports.")
 
