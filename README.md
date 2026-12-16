@@ -155,17 +155,17 @@
 
 <blockquote>
 
-![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-%23000000.svg?style=plastic&logo=readthedocs&logoColor=white)
+![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-%23000000.svg?style=plastic&logo=readthedocs&logoColor=000000&color=755388)
 
-![Docusaurus](https://img.shields.io/badge/docusaurus-%233ECC5F.svg?style=plastic&logo=docusaurus&logoColor=white)
+![Docusaurus](https://img.shields.io/badge/docusaurus-%233ECC5F.svg?style=plastic&logo=docusaurus&logoColor=000000&color=755388)
 
-![Sphinx](https://img.shields.io/badge/Sphinx-1000?style=plastic&logo=sphinx&logoColor=ffffff&labelColor=000000&color=000000)
+![Sphinx](https://img.shields.io/badge/Sphinx-1000?style=plastic&logo=sphinx&logoColor=000000&color=755388)
 
-![Docsify](https://img.shields.io/badge/docsify-%232ECE53.svg?style=plastic&logo=docsify&logoColor=white)
+![Docsify](https://img.shields.io/badge/docsify-%232ECE53.svg?style=plastic&logo=docsify&logoColor=000000&color=755388)
 
-![Quarto](https://img.shields.io/badge/Quarto-1000?style=plastic&logo=quarto&logoColor=ffffff&labelColor=39729E&color=000000)
+![Quarto](https://img.shields.io/badge/Quarto-1000?style=plastic&logo=quarto&logoColor=000000&color=755388)
 
-![MkDocs](https://img.shields.io/badge/MkDocs-1000?style=plastic&logo=materialformkdocs&logoColor=ffffff&labelColor=526CFE&color=000000)
+![MkDocs](https://img.shields.io/badge/MkDocs-1000?style=plastic&logo=materialformkdocs&logoColor=000000&color=755388)
 
 </blockquote>
 
