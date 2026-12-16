@@ -201,13 +201,13 @@
 
 <blockquote>
 
-![Galaxy training ](https://img.shields.io/badge/Galaxy_training-1000?style=plastic&logo=osf&logoColor=ffffff&labelColor=2CB9F1&color=000000)
+![Galaxy training ](https://img.shields.io/badge/Galaxy_training-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
 
-![Galaxy Project](https://img.shields.io/badge/Galaxy_Project-1000?style=plastic&logo=osf&logoColor=ffffff&labelColor=2CB9F1&color=000000)
+![Galaxy Project](https://img.shields.io/badge/Galaxy_Project-1000?style=plastic&logo=osf&logoColor=000000&color=E7B38A)
 
-![Bioconductor](https://img.shields.io/badge/Bioconductor-1000?style=plastic&logo=bioconductor&logoColor=ffffff&labelColor=1A81C2&color=000000)
+![Bioconductor](https://img.shields.io/badge/Bioconductor-1000?style=plastic&logo=bioconductor&logoColor=000000&color=E7B38A)
 
-![Open Bioinformatics Foundation](https://img.shields.io/badge/Open_Bioinformatics_Foundation-1000?style=plastic&logo=opensourceinitiative&logoColor=ffffff&labelColor=3DA639&color=000000)
+![Open Bioinformatics Foundation](https://img.shields.io/badge/Open_Bioinformatics_Foundation-1000?style=plastic&logo=opensourceinitiative&logoColor=000000&color=E7B38A)
 
 </blockquote>
 
