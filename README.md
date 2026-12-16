@@ -57,6 +57,10 @@
 
 </div>
 
+<br/>
+
+<table align="left">
+  
 <h3>My learning focuses and interests:</h3>
 
 <br/>
