@@ -133,21 +133,21 @@
 
 <blockquote>
 
-![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=ffffff&labelColor=006699&color=000000)
+![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=000000&color=B1548F)
 
-![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&labelColor=F68212&color=000000)
+![FAIR Data](https://img.shields.io/badge/FAIR_Data-1000?style=plastic&labelColor=B1548F&color=B1548F)
 
-![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&labelColor=F68212&color=000000)
+![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&labelColor=B1548F&color=B1548F)
 
-![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=ffffff&labelColor=FF3621&color=000000)
+![ISA](https://img.shields.io/badge/ISA-1000?style=plastic&logo=databricks&logoColor=000000&color=B1548F)
 
-![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=white)
+![Risa](https://img.shields.io/badge/Risa-%23276DC3.svg?style=plastic&logo=r&logoColor=000000&color=B1548F)
 
-![Darwin Core](https://img.shields.io/badge/Darwin_Core-1000?style=plastic&labelColor=199900&color=000000)
+![Darwin Core](https://img.shields.io/badge/Darwin_Core-1000?style=plastic&labelColor=B1548F&color=B1548F)
 
-![RO-Crate](https://img.shields.io/badge/RO--Crate-1000?style=plastic&logo=json&logoColor=ffffff&labelColor=000000&color=000000)
+![RO-Crate](https://img.shields.io/badge/RO--Crate-1000?style=plastic&logo=json&logoColor=000000&color=B1548F)
 
-![Bioschemas](https://img.shields.io/badge/Bioschemas-1000?style=plastic&logo=json&logoColor=ffffff&labelColor=000000&color=000000)
+![Bioschemas](https://img.shields.io/badge/Bioschemas-1000?style=plastic&logo=json&logoColor=000000&color=B1548F)
 
 </blockquote>
 
