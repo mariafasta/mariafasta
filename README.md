@@ -59,19 +59,13 @@
 
 <br/>
 
-<table align="left">
-
-<br/>
-
-<h3>What I know</h3>
-
-<h3>Literally nothing; I’m still studying everything that’s here.</h3>
+<table align="left"/>
 
 <br/>
 
 <h3>My Learning focuses and interests:</h3>
 
-<h3>Topics I am really currently investing time in</h3>
+<h3>Topics I am really currently investing time in, building my foundation from scratch</h3>
 
 ![NASA OSDR](https://img.shields.io/badge/NASA_OSDR-1000?style=plastic&logo=nasa&logoColor=000000&color=E7B38A) 
 
@@ -99,52 +93,17 @@
 
 ![Markdown](https://img.shields.io/badge/Markdown-1000?style=plastic&logo=markdown&logoColor=000000&color=E7B38A "Simple text formatting language (.md). Used for writing README.md files on GitHub, as well as documentation and scientific reports.")
 
- <h3>What I'm curious about:</h3>
-
-<h3>˚⋆ ⊹₊ Languages, Libraries, and Terminal ₊⊹ ⋆˚</h3>
-
-<blockquote>
-
-![Pandas](https://img.shields.io/badge/pandas-1000?style=plastic&logo=pandas&logoColor=000000&color=E7B38A "Pandas: Python library for tables. Used to clean, filter, and cross-reference large spreadsheets(.csv, .tsv)")
-  
-
-![NumPy](https://img.shields.io/badge/NumPy-1000?style=plastic&logo=numpy&logoColor=000000&color=E7B38A "NumPy:Python library for calculations. Handling numerical arrays and missing values (NaN)")
- 
-
-![SciPy](https://img.shields.io/badge/SciPy-1000?style=plastic&logo=scipy&logoColor=000000&color=E7B38A "SciPy: Python's scientific library. Run statistical tests and numerical analyses on data.")
+<table align="left"/>
 
 
-![Bash Script](https://img.shields.io/badge/bash_script-1000?style=plastic&logo=gnu-bash&logoColor=000000&color=E7B38A) 
-
-
-</blockquote> 
-
-<h3>˚⋆ ⊹₊ Text, Data, and Documentation Formats ₊⊹ ⋆˚</h3>
+<h3>Areas and topics I'm curious about</h3>
 
 <blockquote>
- 
- ![OpenAPI_Initiative](https://img.shields.io/badge/OpenAPI_Initiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=000000&color=E7B38A "It is an open consortium, hosted under the Linux Foundation, that creates and maintains the global standard for describing and documenting web APIs (the OpenAPI Specification, formerly known as Swagger)")
 
-   
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=000000&color=E7B38A "Scientific typesetting language. Write mathematical formulas and references within your reports.")
-
-</blockquote>
-
-<h3>˚⋆ ⊹₊ Reproducible Pipelines (Workflow Automation) ₊⊹ ⋆˚</h3>
-
-<blockquote>
  
 ![Nextflow](https://img.shields.io/badge/Nextflow-1000?style=plastic&logo=nextflow&logoColor=000000&color=E7B38A "A workflow manager widely used in bioinformatics (the foundation of the nf-core project). It enables the execution of computationally intensive and reproducible scientific analyses on any computer or in the cloud.")
 
 ![Snakemake](https://img.shields.io/badge/Snakemake-1000?style=plastic&logo=python&logoColor=000000&color=E7B38A "Python-based workflow manager. Connects various analysis steps (e.g., downloading -> cleaning -> generating a plot) automatically.")
-
-</blockquote>
-
-<h3>˚⋆ ⊹₊ Metadata Standards and Curation (FAIR Data & Biocuration) ₊⊹ ⋆˚</h3>
-
-<blockquote>
-
-![ENVO (Environment Ontology)](https://img.shields.io/badge/ENVO_(Environment_Ontology)-1000?style=plastic&logo=wikidata&logoColor=000000&color=E7B38A)
 
 ![Biocuration](https://img.shields.io/badge/Biocuration-1000?style=plastic&llogoColor=000000&color=E7B38A)
 
@@ -154,29 +113,10 @@
 
 ![Bioschemas](https://img.shields.io/badge/Bioschemas-1000?style=plastic&logo=json&logoColor=000000&color=E7B38A)
 
-</blockquote>
 
-<h3>˚⋆ ⊹₊ Scientific Documentation (Docs-as-Code) ₊⊹ ⋆˚</h3>
-
-<blockquote>
 
 ![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-1000?style=plastic&logo=readthedocs&logoColor=000000&color=E7B38A)
 
-![Docusaurus](https://img.shields.io/badge/docusaurus-1000?style=plastic&logo=docusaurus&logoColor=000000&color=E7B38A)
-
-![Sphinx](https://img.shields.io/badge/Sphinx-1000?style=plastic&logo=sphinx&logoColor=000000&color=E7B38A)
-
-![Docsify](https://img.shields.io/badge/docsify-1000?style=plastic&logo=docsify&logoColor=000000&color=E7B38A)
-
-![Quarto](https://img.shields.io/badge/Quarto-1000?style=plastic&logo=quarto&logoColor=000000&color=E7B38A)
-
-![MkDocs](https://img.shields.io/badge/MkDocs-1000?style=plastic&logo=materialformkdocs&logoColor=000000&color=E7B38A)
-
-</blockquote>
-
-<h3>˚⋆ ⊹₊ Open Source Focus: Space, Marine & Paleobiology ₊⊹ ⋆˚</h3>
-
-<blockquote>
 
  <!-- NASA & Space Missions -->
  
@@ -198,15 +138,10 @@
 
 ![SPAAM Ancient Metagenomics](https://img.shields.io/badge/SPAAM_Ancient_Metagenomics-1000?style=plastic&logo=openaccess&logoColor=000000&color=E7B38A)
 
-</blockquote>
-
-<h3>˚⋆ ⊹₊ Bioinformatics & Omics Communities ₊⊹ ⋆˚</h3>
-
-<blockquote>
 
 ![Open Bioinformatics Foundation](https://img.shields.io/badge/Open_Bioinformatics_Foundation-1000?style=plastic&logo=opensourceinitiative&logoColor=000000&color=E7B38A)
 
-</blockquote>
+<blockquote/>
 
 <img width="280" src="https://i.giphy.com/S5JSwmQYHOGMo.webp" alt="An animated banner that says under construction, as my README file and my professional journey are currently a work in progress." />
 
